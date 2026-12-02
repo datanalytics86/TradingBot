@@ -1,13 +1,8 @@
 {
-  "timestamp": "2026-12-01T10:08:21.150662+00:00",
-  "status": "error",
-  "equity": 139811.45,
-  "errors": [
-    {
-      "symbol": "QQQ",
-      "message": "{\"code\":40310000,\"existing_order_id\":\"95093665-7304-4113-81ba-93dfcf0ee12b\",\"message\":\"potential wash trade detected. use complex orders\",\"reject_reason\":\"opposite side market/stop order exists\"}"
-    }
-  ],
+  "timestamp": "2026-12-02T16:59:43.562796+00:00",
+  "status": "ok",
+  "equity": 139358.84,
+  "errors": [],
   "summaries": [
     {
       "symbol": "SPY",
@@ -15,9 +10,14 @@
       "action": "ninguna"
     },
     {
+      "symbol": "QQQ",
+      "signal": "SHORT",
+      "action": "ninguna"
+    },
+    {
       "symbol": "IWM",
       "signal": "SHORT",
-      "action": "abre RWM qty=1769.366"
+      "action": "mantiene RWM, stop=27.74"
     }
   ]
 }
