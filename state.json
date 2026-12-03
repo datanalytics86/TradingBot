@@ -8,10 +8,10 @@
       "signal_direction": null
     },
     "QQQ": {
-      "direction": null,
-      "stop": null,
-      "traded_symbol": null,
-      "signal_direction": null
+      "direction": "LONG",
+      "stop": 24.800266810825892,
+      "traded_symbol": "PSQ",
+      "signal_direction": "SHORT"
     },
     "IWM": {
       "direction": "LONG",
@@ -20,6 +20,6 @@
       "signal_direction": "SHORT"
     }
   },
-  "day_start_date": "2026-12-02",
-  "day_start_equity": 139358.84
+  "day_start_date": "2026-12-03",
+  "day_start_equity": 139394.22
 }
