@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-03T21:08:18.247679+00:00",
+  "timestamp": "2026-12-04T10:47:04.182588+00:00",
   "status": "ok",
-  "equity": 139394.22,
+  "equity": 139659.63,
   "errors": [],
   "summaries": [
     {
@@ -12,7 +12,7 @@
     {
       "symbol": "QQQ",
       "signal": "SHORT",
-      "action": "abre PSQ qty=1233.723"
+      "action": "ninguna"
     },
     {
       "symbol": "IWM",
