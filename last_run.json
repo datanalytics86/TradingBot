@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-04T10:47:04.182588+00:00",
+  "timestamp": "2026-12-05T03:01:11.505581+00:00",
   "status": "ok",
-  "equity": 139659.63,
+  "equity": 139884.95,
   "errors": [],
   "summaries": [
     {
-      "symbol": "SPY",
-      "signal": "FLAT",
-      "action": "ninguna"
+      "symbol": "QQQ",
+      "signal": "n/d",
+      "action": "adoptada (sin operar)"
     },
     {
-      "symbol": "QQQ",
+      "symbol": "SPY",
       "signal": "SHORT",
       "action": "ninguna"
     },
