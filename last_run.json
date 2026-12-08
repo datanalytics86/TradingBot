@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-05T03:01:11.505581+00:00",
+  "timestamp": "2026-12-08T07:15:53.608692+00:00",
   "status": "ok",
-  "equity": 139884.95,
+  "equity": 140982.6,
   "errors": [],
   "summaries": [
-    {
-      "symbol": "QQQ",
-      "signal": "n/d",
-      "action": "adoptada (sin operar)"
-    },
     {
       "symbol": "SPY",
       "signal": "SHORT",
       "action": "ninguna"
     },
     {
+      "symbol": "QQQ",
+      "signal": "SHORT",
+      "action": "mantiene PSQ, stop=25.99"
+    },
+    {
       "symbol": "IWM",
       "signal": "SHORT",
-      "action": "mantiene RWM, stop=27.74"
+      "action": "mantiene RWM, stop=28.06"
     }
   ]
 }
