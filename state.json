@@ -15,11 +15,11 @@
     },
     "IWM": {
       "direction": "LONG",
-      "stop": 28.89249917439052,
+      "stop": 29.13678584780012,
       "traded_symbol": "RWM",
       "signal_direction": "SHORT"
     }
   },
-  "day_start_date": "2026-12-11",
-  "day_start_equity": 143337.83
+  "day_start_date": "2026-12-12",
+  "day_start_equity": 143102.29
 }
