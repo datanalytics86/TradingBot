@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-12T11:27:08.313882+00:00",
+  "timestamp": "2026-12-15T15:39:15.033534+00:00",
   "status": "ok",
-  "equity": 143102.29,
+  "equity": 144328.17,
   "errors": [],
   "summaries": [
     {
@@ -12,12 +12,12 @@
     {
       "symbol": "QQQ",
       "signal": "SHORT",
-      "action": "mantiene PSQ, stop=26.53"
+      "action": "mantiene PSQ, stop=27.13"
     },
     {
       "symbol": "IWM",
       "signal": "SHORT",
-      "action": "mantiene RWM, stop=29.14"
+      "action": "mantiene RWM, stop=29.67"
     }
   ]
 }
