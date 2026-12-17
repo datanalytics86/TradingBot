@@ -9,17 +9,17 @@
     },
     "QQQ": {
       "direction": "LONG",
-      "stop": 27.13235248838152,
+      "stop": 27.344999926430837,
       "traded_symbol": "PSQ",
       "signal_direction": "SHORT"
     },
     "IWM": {
       "direction": "LONG",
-      "stop": 29.67373194013323,
+      "stop": 29.87821408680507,
       "traded_symbol": "RWM",
       "signal_direction": "SHORT"
     }
   },
-  "day_start_date": "2026-12-16",
-  "day_start_equity": 144452.14
+  "day_start_date": "2026-12-17",
+  "day_start_equity": 143836.81
 }
