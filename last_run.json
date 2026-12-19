@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-18T00:57:56.803358+00:00",
+  "timestamp": "2026-12-19T00:52:22.346361+00:00",
   "status": "ok",
-  "equity": 141366.16,
+  "equity": 140903.7,
   "errors": [],
   "summaries": [
     {
       "symbol": "SPY",
       "signal": "SHORT",
-      "action": "ninguna"
+      "action": "abre SH qty=1657.203"
     },
     {
       "symbol": "QQQ",
       "signal": "FLAT",
-      "action": "cierre PSQ (stop)"
+      "action": "ninguna"
     },
     {
       "symbol": "IWM",
