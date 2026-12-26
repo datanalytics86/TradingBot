@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-25T01:43:09.709900+00:00",
+  "timestamp": "2026-12-26T01:39:53.364575+00:00",
   "status": "error",
   "equity": 139045.23,
   "errors": [
     {
       "symbol": "IWM",
-      "message": "{\"code\":40310000,\"existing_order_id\":\"f762ef92-65d1-492b-a2e3-cb880f6c876d\",\"message\":\"potential wash trade detected. use complex orders\",\"reject_reason\":\"opposite side market/stop order exists\"}"
+      "message": "{\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"1769.366\",\"held_for_orders\":\"1769.366\",\"message\":\"insufficient qty available for order (requested: 1769.366, available: 0)\",\"symbol\":\"RWM\"}"
     }
   ],
   "summaries": [
     {
       "symbol": "SPY",
-      "signal": "FLAT",
-      "action": "cierre SH (cambio de se\u00f1al)"
+      "signal": "n/d",
+      "action": "adoptada (sin operar)"
     },
     {
       "symbol": "QQQ",
